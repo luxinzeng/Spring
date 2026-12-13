@@ -1,0 +1,10 @@
+com\itheima\service\UserServiceFactory.class
+com\itheima\dao\UserDao.class
+com\itheima\service\UserService.class
+com\itheima\dao\BookDao.class
+com\itheima\service\impl\UserServiceImpl.class
+com\itheima\service\UserServiceFactory2.class
+ClassPathXmlApplicationContext.class
+com\itheima\dao\impl\BookDaoImpl.class
+com\itheima\dao\impl\UserDaoImpl.class
+UserApp.class
